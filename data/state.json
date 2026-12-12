@@ -214,6 +214,11 @@
       "article_id": "6289",
       "url": "https://cafe.naver.com/f-e/cafes/31702916/articles/6289",
       "announced": false
+    },
+    "kopis:PF307620": {
+      "article_id": "6290",
+      "url": "https://cafe.naver.com/f-e/cafes/31702916/articles/6290",
+      "announced": false
     }
   },
   "cafe_last_rejected": {
@@ -228,15 +233,7 @@
       }
     }
   },
-  "cafe_pending": {
-    "event_id": "kopis:PF307620",
-    "subject": "[12.31~01.01 · 문화비축기지 T2 실내공연장] Hey : Day 2027 COUNTDOWN PARTY",
-    "created_at": "2026-12-13T03:59:41.810986+09:00",
-    "target": {
-      "club_id": "31702916",
-      "menu_id": "36"
-    }
-  },
+  "cafe_pending": null,
   "cafe_previous_attempt": {
     "event_id": "kopis:PF301281",
     "subject": "[10-17 · 서울특별시] D-Hack 콘서트: 디핵과 별빛 연맹 1.5 — 33,000원부터",
