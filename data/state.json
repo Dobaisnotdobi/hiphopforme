@@ -219,6 +219,11 @@
       "article_id": "6290",
       "url": "https://cafe.naver.com/f-e/cafes/31702916/articles/6290",
       "announced": false
+    },
+    "kopis:PF307803": {
+      "article_id": "6291",
+      "url": "https://cafe.naver.com/f-e/cafes/31702916/articles/6291",
+      "announced": false
     }
   },
   "cafe_last_rejected": {
@@ -233,15 +238,7 @@
       }
     }
   },
-  "cafe_pending": {
-    "event_id": "kopis:PF307803",
-    "subject": "[01.23~01.24 · 연세대학교 대강당] MC몽 콘서트 〈악마의 재능〉",
-    "created_at": "2026-12-13T03:59:41.810986+09:00",
-    "target": {
-      "club_id": "31702916",
-      "menu_id": "36"
-    }
-  },
+  "cafe_pending": null,
   "cafe_previous_attempt": {
     "event_id": "kopis:PF301281",
     "subject": "[10-17 · 서울특별시] D-Hack 콘서트: 디핵과 별빛 연맹 1.5 — 33,000원부터",
